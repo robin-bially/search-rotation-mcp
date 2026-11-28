@@ -1,3 +1,21 @@
+## v0.6.2 — Dependency refresh
+
+Maintenance release with no change to tools, arguments or configuration. The lockfile
+moves `hono` to 4.13.23, `@hono/node-server` to 2.1.11 and `@types/node` to 26.6.11,
+together with patch updates of a few transitive packages. `npm audit` reports no
+vulnerabilities.
+
+```sh
+brew update && brew upgrade robin-bially/tap/search-rotation
+```
+
+Or run the pinned GitHub version:
+
+```sh
+npx -y --allow-git=all github:robin-bially/search-rotation-mcp#v0.6.2
+```
+
+
 ## v0.6.1 — Security update for hono and the node server adapter
 
 Maintenance release. `hono` moves to 4.13.18 and `@hono/node-server` to 2.1.8, which
