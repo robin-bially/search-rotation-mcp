@@ -1,3 +1,22 @@
+## v0.6.3 — Dependency refresh
+
+Maintenance release with no change to tools, arguments or configuration. The lockfile
+moves `hono` to 4.13.28, `@hono/node-server` to 2.2.0, `@modelcontextprotocol/sdk` to
+1.32.3, `@types/node` to 26.6.12, `tsx` to 4.23.16 and `typescript` to 7.1.2. Among
+the transitive updates, `cross-spawn` moves to 7.1.2 (closes a critical advisory) and
+`jose` to 6.3.1. `npm audit` reports no vulnerabilities.
+
+```sh
+brew update && brew upgrade robin-bially/tap/search-rotation
+```
+
+Or run the pinned GitHub version:
+
+```sh
+npx -y --allow-git=all github:robin-bially/search-rotation-mcp#v0.6.3
+```
+
+
 ## v0.6.2 — Dependency refresh
 
 Maintenance release with no change to tools, arguments or configuration. The lockfile
